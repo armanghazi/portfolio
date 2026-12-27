@@ -58,12 +58,17 @@
 
 .hero-photo {
   order: 0;
+  padding: 0;
+  margin: 0;
 }
 
 .user-image {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 0;
+  margin: 0;
+  gap: 0;
 }
 
 .user-image img {
@@ -71,10 +76,8 @@
   width: 100%;
   max-width: 280px;
   height: auto;
-  aspect-ratio: 3.2 / 2.6;
-  object-fit: contain;
-  border-radius: 12px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
 }
 
 /* ---------------------- */
