@@ -7,7 +7,7 @@ const ThankYou = () => {
   const { t } = useTranslation('thankyou');
 
   return (
-    <section className="thank-you-section">
+    <section className="Thank-you-section">
       <h1 className="thank-you-title">
         <FaCheckCircle />
         {t('title')}
